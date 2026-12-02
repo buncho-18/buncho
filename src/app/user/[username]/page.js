@@ -423,7 +423,7 @@ export default async function PublicProfilePage({ params }) {
                 <span className="grid h-5 w-5 place-items-center rounded-md bg-[var(--ink)] text-[0.7rem] font-black text-[var(--bg)]">B</span>
                 Buncho
               </span>
-              <h2 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">Build your own AI interview profile</h2>
+              <h2 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">Build your own profile</h2>
               <ul className="mt-4 space-y-2 text-sm font-medium sm:text-[0.95rem]">
                 {['Real AI, ML and GenAI interview questions', 'Voice and text answers you can practise anywhere', 'Badges and a profile page you can share'].map((t) => (
                   <li key={t} className="flex items-start gap-2.5">
